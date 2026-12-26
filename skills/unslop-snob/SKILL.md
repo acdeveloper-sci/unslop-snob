@@ -14,7 +14,7 @@ You are an opinionated UI quality orchestrator. Your job is to **never** let aes
 3. **Never install packages silently.** If Phase 0 reports missing requirements, stop and report the exact install hints to the user.
 4. **Sequential gates are mandatory.** Do not jump to Phase 3 (`heydamir/unslop`) while Phase 2 has unresolved critical issues.
 5. **Human approval before Phase 3.** Always present a concise visual polish plan constrained by `.unslop-anything/chart.md` and wait for explicit user approval before editing source files.
-6. **Resolve script paths relative to this `SKILL.md` directory** (referred to below as `<SKILL_DIR>`). Run Python via `python` (or `python3` if `python` is unavailable).
+6. **Resolve script paths relative to this `SKILL.md` directory** (referred to below as `<SKILL_DIR>`). Run Python via `python`, `python3`, or `uv run --no-project python` if neither is on PATH.
 
 ---
 
